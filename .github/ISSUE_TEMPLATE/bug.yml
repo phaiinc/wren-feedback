@@ -1,0 +1,14 @@
+name: Report a problem
+description: Something in Wren didn't work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "This is public. Leave out names, messages, addresses and anything private."
+  - type: textarea
+    id: what
+    attributes: {label: What happened, description: "What you did, what you expected, what you saw."}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: Wren version, description: "Settings › About."}

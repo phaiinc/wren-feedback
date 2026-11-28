@@ -1,0 +1,11 @@
+name: Suggest a feature
+description: An idea that would make Wren more useful.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "This is public. Leave out anything private."
+  - type: textarea
+    id: idea
+    attributes: {label: Your idea, description: "What you'd like Wren to do, and why."}
+    validations: {required: true}
